@@ -1,5 +1,5 @@
 {
-  "version": "30-nov-2026 · 05:06",
+  "version": "30-nov-2026 · 13:34",
   "ficheros": {
     "js/lib/pdf.worker.iife.js": "1b783f0bbc7559bda0640fbd1c77cf122cec3d4c6d8f3ddb55c6bc430bab5af7",
     "js/lib/pdf.iife.js": "0569af2aad6e5236994a94dbc68e309d38b95af43c4fe42eb66d16c982f4a96b",
@@ -599,7 +599,7 @@
     "js/largo-de-rutas.js": "5019480847200bbb25cd079b854d6940bb10e9155651a92f578dc7195f8c53d2",
     "js/lector-documentos.js": "c5305d1579634e3de05910a79cc54f2e438e6ff511f986ba04157afbab17c736",
     "js/lector.js": "f20921eef7e0e3ad1dd0775f960902f667425eada6cb63c591f709d33300a88f",
-    "js/lib/docx-preview.min.js": "c4a133c65a112799e35b143c572dfff9e923a3bf39b5fd3b07a06aa0f8f530c2",
+    "js/lib/docx-preview.min.js": "765193499153fcfd4495f9c578f4f987a4861039bcae44384f84229244ba97bd",
     "js/lib/html2canvas.min.js": "e87e550794322e574a1fda0c1549a3c70dae5a93d9113417a429016838eab8cb",
     "js/lib/jszip.min.js": "acc7e41455a80765b5fd9c7ee1b8078a6d160bbbca455aeae854de65c947d59e",
     "js/lib/pdf-lib.min.js": "278627f3a5e3efa95e77ab565f10831d3cdb9cbb617ef8388d6ff4bf962d4887",
@@ -651,7 +651,7 @@
     "js/notas-migracion.js": "7ce2b1a9b9f3b2d074feb2137c072dab6c8b580b0d1bfac09439297f6a3cce07",
     "js/notas.js": "bfd872965303cd963fce24a8e99fd0dd65ee215cb0b20508512381f8e8e5f310",
     "js/novedades-ventana.js": "ef2d730794b0424a156f4b351a81d8f4e107feedba2560b08cc4c1b7531f1f57",
-    "js/novedades.js": "33196ca07ecc3f064ddf7393ff605c944a0982d8166f1f24858d28e59c19064e",
+    "js/novedades.js": "1c8dff66304e648b292f93efdee1f64be0c1e684bad92fb2f62d23abc1dc0241",
     "js/nucleo-registro.js": "c4a5b2c625923c8bcfc029b046b28554872250c11b0662a6923d0eea7924356d",
     "js/nucleo-tipos.js": "ffe5a0379e22339b5a55d13a9fccee48528b8587664f1cd2b256a29e830ff14e",
     "js/nucleo.js": "3ba8c71d9b621e354e1c56554d375fb8fc3794cea86b61dcd6a6132b31a52a86",
@@ -821,7 +821,7 @@
     "js/util.js": "81258da61f4e59665e2d25e42c518ad75c4fc82c40bac7571a839db974b4722e",
     "js/varios-cuadro.js": "c38cb7e94b6f0748ef14d081251e4e155087215c19fb7d9333a8ead674d02c3d",
     "js/verificacion.js": "7bae57add882f3738d3eb3a75585781d32ed4c5389714339f99708eba5337ccc",
-    "js/version.js": "0fd30d840276d05b188a524a439ee56692e3ca98d2a60536e9a129315f59ddec",
+    "js/version.js": "2d0ed34911ffcd7cc3fc01340b010af1e508d5166f18b5d000e20b93f932a3fc",
     "js/versiones-previas.js": "8a71e15214cb1e4dff932e6d2ebb4ff69296c622daea975f177d441e19e85b51",
     "js/via-contacto.js": "2765fce39dd899badad5664b3a27ac0f857d9a2bf440e56e7998e1c57b4722f1",
     "js/visor.js": "dc094c1f5a8f95c2e95e082d4398040cb2d25f5f288dc2f956e15a48a939fcfb",
