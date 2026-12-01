@@ -1,5 +1,5 @@
 {
-  "version": "1-dic-2026 · 08:56",
+  "version": "1-dic-2026 · 11:16",
   "ficheros": {
     "js/lib/pdf.worker.iife.js": "1b783f0bbc7559bda0640fbd1c77cf122cec3d4c6d8f3ddb55c6bc430bab5af7",
     "js/lib/pdf.iife.js": "0569af2aad6e5236994a94dbc68e309d38b95af43c4fe42eb66d16c982f4a96b",
@@ -159,7 +159,7 @@
     "css/via-contacto.css": "cfec9702680f7af3216c61171a3a3b1a6d23c5cac5fd5701714f6063ae472e6b",
     "css/visor.css": "ef2d1dddeb07ead4f2d99b21fba75699886d0f0b0f1827c7cb857a4263d988ab",
     "css/vista.css": "c501a176034ca807bb4ba3f738f5c294b090309c93847134d4cdb0bc1cff0c1d",
-    "css/word-visor.css": "f24cce54d80a517245916bcae8762ee66f611fe5a7a735de51fc57c69bd0991e",
+    "css/word-visor.css": "53f907f46cd083cbb0f2bb01d8181356b4129a18a40c5f613e54baa181acafa0",
     "favicon.svg": "b19dd6178a27404df9b5b1601a6f484e3e0ab516166e1d81b0ec3d5f6765cbac",
     "index.html": "3c4986c3cf364e9daf3c1209725c413accdd3bd766b96e90e6ba547793f36037",
     "js/actividades-antigua.js": "bb985a9b9fcaac0366423569dce79e5361f01ff1ddff183e58f522361ef89a1b",
@@ -823,7 +823,7 @@
     "js/util.js": "81258da61f4e59665e2d25e42c518ad75c4fc82c40bac7571a839db974b4722e",
     "js/varios-cuadro.js": "c38cb7e94b6f0748ef14d081251e4e155087215c19fb7d9333a8ead674d02c3d",
     "js/verificacion.js": "7bae57add882f3738d3eb3a75585781d32ed4c5389714339f99708eba5337ccc",
-    "js/version.js": "a3050a23fac2102a60fc78b7bcd4f84cb640c3795e6320c64b8c2b53b69a8813",
+    "js/version.js": "5f4691deff1c725fd8febd4830c4552f9ee9f54530795ab1494f8167bbc1f131",
     "js/versiones-previas.js": "8a71e15214cb1e4dff932e6d2ebb4ff69296c622daea975f177d441e19e85b51",
     "js/via-contacto.js": "2765fce39dd899badad5664b3a27ac0f857d9a2bf440e56e7998e1c57b4722f1",
     "js/visor.js": "dc094c1f5a8f95c2e95e082d4398040cb2d25f5f288dc2f956e15a48a939fcfb",
