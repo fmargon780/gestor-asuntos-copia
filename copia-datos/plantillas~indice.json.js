@@ -749,7 +749,7 @@ window.__COPIA__["plantillas/indice.json"] = [
   {
     "nombre": "Nota a la familia sobre el aula de convivencia",
     "categoria": "ALUMNADO",
-    "tipo": "EXPULSIÓN AULA CONVICENCIA",
+    "tipo": "EXPULSIÓN AULA CONVIVENCIA",
     "clase": "documento",
     "id": "pd-aula-nota",
     "fichero": "nota-aula-convivencia.docx",
@@ -761,7 +761,7 @@ window.__COPIA__["plantillas/indice.json"] = [
   {
     "nombre": "Nota a la familia sobre el aula de convivencia (correo)",
     "categoria": "ALUMNADO",
-    "tipo": "EXPULSIÓN AULA CONVICENCIA",
+    "tipo": "EXPULSIÓN AULA CONVIVENCIA",
     "clase": "correo",
     "id": "pl-aula-nota-correo",
     "para": [
