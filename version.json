@@ -1,5 +1,5 @@
 {
-  "version": "3-dic-2026 · 05:20",
+  "version": "3-dic-2026 · 13:19",
   "ficheros": {
     "js/lib/pdf.worker.iife.js": "1b783f0bbc7559bda0640fbd1c77cf122cec3d4c6d8f3ddb55c6bc430bab5af7",
     "js/lib/pdf.iife.js": "0569af2aad6e5236994a94dbc68e309d38b95af43c4fe42eb66d16c982f4a96b",
@@ -685,7 +685,7 @@
     "js/papelera-vaciado.js": "4b1c31fa59476ad520aaed6fd4b4b296b4ff7e20fb2f0d5d1d4c053f95d5627f",
     "js/papelera.js": "5474d5830ed7f2db399a91e5a7ed2243608436dddf93b4e7c2ec59b6651b2048",
     "js/parecido-de-carpetas.js": "6b9017b0c8fe8251b76bc7ca4d09cd6af25c0942ec4c6adb373fbb6b5a6955bc",
-    "js/pasar-a-direccion-nueva.js": "1322777041d071a409fff6ee8eb401bdbd52127642288d760b02138195931331",
+    "js/pasar-a-direccion-nueva.js": "1507a6782bb56bc3d51d83f9e6621ac321cf9fc96a9b74aaff9d881a50ac5666",
     "js/pasar-a-drive-ajustes.js": "1a2587b2efc2309f567545cdf1b455f8b3073d67541075394abe8c0edc15354c",
     "js/pasar-a-drive.js": "48ca904b6209634e69abb3d6dbad0e2aa3b31c3f39e41210e972c9e2786e51c7",
     "js/pdf-a-parrafos.js": "47a0e17da0d8d657cca13d5cc4f84dba697245348a16a7dd99b8dfbb9d27505f",
@@ -840,7 +840,7 @@
     "js/util.js": "81258da61f4e59665e2d25e42c518ad75c4fc82c40bac7571a839db974b4722e",
     "js/varios-cuadro.js": "c38cb7e94b6f0748ef14d081251e4e155087215c19fb7d9333a8ead674d02c3d",
     "js/verificacion.js": "7bae57add882f3738d3eb3a75585781d32ed4c5389714339f99708eba5337ccc",
-    "js/version.js": "3a6f69613eed6f3ebd866c784f06e5caf53c1348d7ae6ecd687d14e03210812c",
+    "js/version.js": "8daeb57f4fe27892779f7db499ba38bad59d76485d28dde53a19e490bd6a035b",
     "js/versiones-previas.js": "8a71e15214cb1e4dff932e6d2ebb4ff69296c622daea975f177d441e19e85b51",
     "js/via-contacto.js": "2765fce39dd899badad5664b3a27ac0f857d9a2bf440e56e7998e1c57b4722f1",
     "js/visor.js": "dc094c1f5a8f95c2e95e082d4398040cb2d25f5f288dc2f956e15a48a939fcfb",
