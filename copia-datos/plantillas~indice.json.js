@@ -525,6 +525,17 @@ window.__COPIA__["plantillas/indice.json"] = [
     "vistoBueno": ""
   },
   {
+    "nombre": "Oficio de remisión de alumnado absentista",
+    "categoria": "OTROS",
+    "tipo": "ALUMNADO ABSENTISTA",
+    "clase": "documento",
+    "fichero": "oficio-remision-absentismo.docx",
+    "tipoDocumento": "OFICIO",
+    "texto": "remision absentismo",
+    "firmante": "secretaria",
+    "vistoBueno": "direccion"
+  },
+  {
     "nombre": "Certificado de función tutorial",
     "categoria": "PERSONAL",
     "tipo": "DESEMPEÑO FUNCIÓN TUTORIAL",
