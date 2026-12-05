@@ -3,9 +3,9 @@ window.__COPIA__["datos-biblioteca/guias-propuestas.json"] = {
  "version": 1,
  "propuestas": [
   {
-   "id": "compra-2026-12-05-1855",
+   "id": "compra-2026-12-05-1900",
    "tipo": "COMPRA",
-   "fecha": "2026-12-05T17:55:00.000Z",
+   "fecha": "2026-12-05T18:00:00.000Z",
    "campos": [
     {
      "nombre": "Pedido nuestro",
@@ -65,7 +65,7 @@ window.__COPIA__["datos-biblioteca/guias-propuestas.json"] = {
        "Sí"
       ]
      },
-     "comoSeHace": "Si viene de «Material», el documento de pedido ya está hecho: míralo y envíalo. Si lo haces a mano, genéralo con la plantilla «Pedido al proveedor»."
+     "comoSeHace": "Si viene de «Material», el documento de pedido ya está hecho: míralo. Si lo haces a mano, genéralo con la plantilla «Pedido al proveedor». Quién lo firma depende del pedido: al pulsar «Poner a la firma» eliges quién (por ejemplo, Secretaría). Si no necesita firma, marca a mano el paso «Firmado». Después, envíalo."
     },
     {
      "texto": "Comprobar lo recibido",
