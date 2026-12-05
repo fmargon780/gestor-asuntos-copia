@@ -63,6 +63,30 @@ window.__COPIA__["plantillas/indice.json"] = [
     "vistoBueno": ""
   },
   {
+    "nombre": "Baja de matrícula aceptada",
+    "categoria": "ALUMNADO",
+    "tipo": "BAJA MATRICULA",
+    "clase": "correo",
+    "id": "pl-baja-aceptada",
+    "para": [
+      "interesado",
+      "legales"
+    ],
+    "cuerpo": "Les enviamos firmada la resolución de la Dirección por la que se acepta la baja en la matrícula de {{NOMBRE NATURAL}} en el {{CENTRO}}, que solicitaron.\n\nSi necesitan cualquier documento del expediente, pueden pedirlo en la Secretaría del centro."
+  },
+  {
+    "nombre": "Devolución de libros de gratuidad",
+    "categoria": "ALUMNADO",
+    "tipo": "BAJA MATRICULA",
+    "clase": "documento",
+    "fichero": "devolucion-libros.docx",
+    "tipoDocumento": "CERTIFICADO",
+    "texto": "libros",
+    "firmante": "secretaria",
+    "vistoBueno": "direccion",
+    "antes": "Devolución de libros de gratuidad por traslado"
+  },
+  {
     "nombre": "Resolución de baja · familia",
     "categoria": "ALUMNADO",
     "tipo": "BAJA MATRICULA",
@@ -94,6 +118,18 @@ window.__COPIA__["plantillas/indice.json"] = [
     "fichero": "resolucion-baja-traslado-extranjero.docx",
     "tipoDocumento": "RESOLUCION",
     "texto": "baja",
+    "firmante": "direccion",
+    "vistoBueno": ""
+  },
+  {
+    "nombre": "Solicitud de baja de matrícula",
+    "categoria": "ALUMNADO",
+    "tipo": "BAJA MATRICULA",
+    "clase": "documento",
+    "id": "pd-baja-solicitud",
+    "fichero": "solicitud-baja-matricula.docx",
+    "tipoDocumento": "SOLICITUD-RESOLUCIÓN",
+    "texto": "baja solicitud",
     "firmante": "direccion",
     "vistoBueno": ""
   },
