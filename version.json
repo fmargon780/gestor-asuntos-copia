@@ -1,5 +1,5 @@
 {
-  "version": "7-dic-2026 · 09:27",
+  "version": "7-dic-2026 · 09:33",
   "ficheros": {
     "js/lib/pdf.worker.iife.js": "1b783f0bbc7559bda0640fbd1c77cf122cec3d4c6d8f3ddb55c6bc430bab5af7",
     "js/lib/pdf.iife.js": "0569af2aad6e5236994a94dbc68e309d38b95af43c4fe42eb66d16c982f4a96b",
@@ -809,7 +809,7 @@
     "js/plantillas-ajustes-centro.js": "dd5263ac2604c2cd82e81772b45c6f353edf0ffb1cb62cb37bd99e5686549686",
     "js/plantillas-ajustes-editor.js": "41343ab3ce400ea6e5263de69a2fe2e2d757be34e1e8e92428b29cf07d15191a",
     "js/plantillas-ajustes.js": "228622bff428ada4c2c08e40afb935d93352227a051f48349d8c11e5ae3f7a4b",
-    "js/plantillas-centro.js": "c7c5ae6ac5a4063f74b3c67b0c7cd08c87811754982150691eadcff915a71837",
+    "js/plantillas-centro.js": "6c3465271e9dfaa24a099c5512db41f1f8be4678cfc0dc6fd83ee9290dff8eca",
     "js/plantillas-descargar.js": "9e45f092d2aae3a94e558a0ece011b9872d665168118d88c33b074261732e2fa",
     "js/plantillas-documento-ajustes.js": "1017c455426f34460ec3c293866f66e6fdfe385f9dbb2f035dc3a2a8de31a2cf",
     "js/plantillas-documento-elegir.js": "da863f8d1075e1a0278f8af39e2d75c7e6ee0eb4ba4dc1efdd79f306ace416f9",
@@ -941,7 +941,7 @@
     "js/varios-cuadro.js": "c38cb7e94b6f0748ef14d081251e4e155087215c19fb7d9333a8ead674d02c3d",
     "js/ventanilla-comunicacion.js": "ac36651141a7c3a932dc1b0081dac230f2ac6a835033adef65c6e3e64ae55fff",
     "js/verificacion.js": "7bae57add882f3738d3eb3a75585781d32ed4c5389714339f99708eba5337ccc",
-    "js/version.js": "e1c38831398e6001e27afa745f666e15c4732a2174affb6bdeae936665056729",
+    "js/version.js": "a2171be672276845bade7f43fa7727d3fa30acaea7688a1f151193039cffbaff",
     "js/versiones-previas.js": "8a71e15214cb1e4dff932e6d2ebb4ff69296c622daea975f177d441e19e85b51",
     "js/via-contacto.js": "2765fce39dd899badad5664b3a27ac0f857d9a2bf440e56e7998e1c57b4722f1",
     "js/visor.js": "5ae0f9fea162f97557029953d630a496851d1ba9955c728265e11a4756863693",
