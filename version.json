@@ -1,5 +1,5 @@
 {
-  "version": "7-dic-2026 · 08:44",
+  "version": "7-dic-2026 · 09:27",
   "ficheros": {
     "js/lib/pdf.worker.iife.js": "1b783f0bbc7559bda0640fbd1c77cf122cec3d4c6d8f3ddb55c6bc430bab5af7",
     "js/lib/pdf.iife.js": "0569af2aad6e5236994a94dbc68e309d38b95af43c4fe42eb66d16c982f4a96b",
@@ -446,7 +446,7 @@
     "js/demo/datos-baja-peticion.js": "6514c48c46d2d42cb3204a867d697ba62d22f2b145aab5ecfc3c7259431da545",
     "js/demo/datos-baja.js": "28d51556fdc2c86c77ffebaf5d7af20860795d2193f54d16cb3263551d7b2744",
     "js/demo/datos-biblioteca.js": "08686f535719f8a50dd3b02bdb8ef4a22eb087ed4d22362bcda2bb8012134a1b",
-    "js/demo/datos-cambiar-campos.js": "9852ced3960926c032aad20aee82f3aaee3d782eae4ca088e8bd5faeb08d8758",
+    "js/demo/datos-cambiar-campos.js": "f801de8f7523b35c7cc774626d98cbe9a553d32efc476ae350679aa161a2d653",
     "js/demo/datos-cambio-centro.js": "9bc50cf3d9115b38ca760617973f3bf8550aaaf5ede144dfea9df5ef9252dc12",
     "js/demo/datos-cambios.js": "aa36208bcd2949a6cf05e34083bddd9adf4815de151a4f030c78ab86a3143c38",
     "js/demo/datos-cargos.js": "dc4355312fd8b1aec25bd310c1a38e0b5b44436828a29ab255283be2f089a77c",
@@ -941,7 +941,7 @@
     "js/varios-cuadro.js": "c38cb7e94b6f0748ef14d081251e4e155087215c19fb7d9333a8ead674d02c3d",
     "js/ventanilla-comunicacion.js": "ac36651141a7c3a932dc1b0081dac230f2ac6a835033adef65c6e3e64ae55fff",
     "js/verificacion.js": "7bae57add882f3738d3eb3a75585781d32ed4c5389714339f99708eba5337ccc",
-    "js/version.js": "051b508a1b8dd861f8aa678bf39d8beb39a6659a6df39386b3cf6dc8f58232db",
+    "js/version.js": "e1c38831398e6001e27afa745f666e15c4732a2174affb6bdeae936665056729",
     "js/versiones-previas.js": "8a71e15214cb1e4dff932e6d2ebb4ff69296c622daea975f177d441e19e85b51",
     "js/via-contacto.js": "2765fce39dd899badad5664b3a27ac0f857d9a2bf440e56e7998e1c57b4722f1",
     "js/visor.js": "5ae0f9fea162f97557029953d630a496851d1ba9955c728265e11a4756863693",
