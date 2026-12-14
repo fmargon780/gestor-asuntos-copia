@@ -1,5 +1,5 @@
 {
-  "version": "14-dic-2026 · 21:24",
+  "version": "14-dic-2026 · 21:30",
   "ficheros": {
     "js/lib/pdf.worker.iife.js": "1b783f0bbc7559bda0640fbd1c77cf122cec3d4c6d8f3ddb55c6bc430bab5af7",
     "js/lib/pdf.iife.js": "0569af2aad6e5236994a94dbc68e309d38b95af43c4fe42eb66d16c982f4a96b",
@@ -976,7 +976,7 @@
     "js/varios-cuadro.js": "c38cb7e94b6f0748ef14d081251e4e155087215c19fb7d9333a8ead674d02c3d",
     "js/ventanilla-comunicacion.js": "ac36651141a7c3a932dc1b0081dac230f2ac6a835033adef65c6e3e64ae55fff",
     "js/verificacion.js": "7bae57add882f3738d3eb3a75585781d32ed4c5389714339f99708eba5337ccc",
-    "js/version.js": "a7889ce2fb97b2f49c4f83594bb9ae7782bf6c1ade93f2da977bc97075674961",
+    "js/version.js": "f63aee452c1cdd14d72da384426957b0295e33004361ee669a6b2d41de6d9107",
     "js/versiones-previas.js": "8a71e15214cb1e4dff932e6d2ebb4ff69296c622daea975f177d441e19e85b51",
     "js/via-contacto.js": "2765fce39dd899badad5664b3a27ac0f857d9a2bf440e56e7998e1c57b4722f1",
     "js/visor.js": "5ae0f9fea162f97557029953d630a496851d1ba9955c728265e11a4756863693",
