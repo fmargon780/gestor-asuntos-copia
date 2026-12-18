@@ -1,5 +1,5 @@
 {
-  "version": "18-dic-2026 · 13:04",
+  "version": "18-dic-2026 · 13:13",
   "ficheros": {
     "js/lib/pdf.worker.iife.js": "1b783f0bbc7559bda0640fbd1c77cf122cec3d4c6d8f3ddb55c6bc430bab5af7",
     "js/lib/pdf.iife.js": "0569af2aad6e5236994a94dbc68e309d38b95af43c4fe42eb66d16c982f4a96b",
@@ -215,7 +215,7 @@
     "js/actualizar-copia.js": "356452025047bc2f07a2e6fbd1785032b662173b837d333744df870d64c3cbc0",
     "js/administraciones-destino.js": "1c7c506a1383ecff621efad09635653d2dc24dd37dbe9a0f4fb5c841eca54bf1",
     "js/administraciones-ficha.js": "ca88400eb64e0f0c36a3f791dfc6dd0c4bfe3c08ec251a1682fcc1e9fdf9564c",
-    "js/administraciones-traer.js": "8c99541290f565f303860c9578632036aede332fdc436eb48d9eb4dbfaf05804",
+    "js/administraciones-traer.js": "1479996dd8e5c78fd9a0029736aef110bf9ac6d07ba6e095211f182a9711d92e",
     "js/administraciones.js": "b6248c38c5e5ce2fe21e069d6c93809742bc79de4ed8ceb0c21d1b0fe7afb35f",
     "js/ajustes-buscador.js": "289d807ab0ec3635319f520d2f0645a56b381fb74fd0d4271e74de56d0d6e997",
     "js/ajustes-centro.js": "de57196a14bf3fed66e09bedfb6678a6582300410130db630ae81c6ef0a05185",
@@ -806,7 +806,7 @@
     "js/notas-migracion.js": "7ce2b1a9b9f3b2d074feb2137c072dab6c8b580b0d1bfac09439297f6a3cce07",
     "js/notas.js": "bfd872965303cd963fce24a8e99fd0dd65ee215cb0b20508512381f8e8e5f310",
     "js/novedades-ventana.js": "ef2d730794b0424a156f4b351a81d8f4e107feedba2560b08cc4c1b7531f1f57",
-    "js/novedades.js": "3883245874f9187bc78be42da293902f9d5a17409208854d2f24cbc653ab2491",
+    "js/novedades.js": "40485711247384894cff2a75c3589e33f9497f4d7d35a1de03f2c3d2105d5509",
     "js/nucleo-registro.js": "d5ddc5d819f4f43e6ab3ea2f3ed6a6e3edc02578f8f6643d0c8c9eb50b631ee2",
     "js/nucleo-tipos.js": "ffe5a0379e22339b5a55d13a9fccee48528b8587664f1cd2b256a29e830ff14e",
     "js/nucleo.js": "104d2b69821b3e4e4dafce759c4a4eeebc59d83a73572893a7430a8d8a55fb4a",
@@ -1016,7 +1016,7 @@
     "js/varios-cuadro.js": "c38cb7e94b6f0748ef14d081251e4e155087215c19fb7d9333a8ead674d02c3d",
     "js/ventanilla-comunicacion.js": "ac36651141a7c3a932dc1b0081dac230f2ac6a835033adef65c6e3e64ae55fff",
     "js/verificacion.js": "7bae57add882f3738d3eb3a75585781d32ed4c5389714339f99708eba5337ccc",
-    "js/version.js": "8ba1f062498d9976d04432b296065ad1821b50f0b8dc5ea3149e38ac5b47a2f5",
+    "js/version.js": "e56119691b271d1dfd619639b386f47fd1c2c42e0407ab279f0e169eb88e0520",
     "js/versiones-previas.js": "8a71e15214cb1e4dff932e6d2ebb4ff69296c622daea975f177d441e19e85b51",
     "js/via-contacto.js": "2765fce39dd899badad5664b3a27ac0f857d9a2bf440e56e7998e1c57b4722f1",
     "js/visor.js": "5ae0f9fea162f97557029953d630a496851d1ba9955c728265e11a4756863693",
