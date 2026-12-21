@@ -1,5 +1,5 @@
 {
-  "version": "21-dic-2026 · 18:33",
+  "version": "21-dic-2026 · 18:38",
   "ficheros": {
     "js/lib/pdf.worker.iife.js": "1b783f0bbc7559bda0640fbd1c77cf122cec3d4c6d8f3ddb55c6bc430bab5af7",
     "js/lib/pdf.iife.js": "0569af2aad6e5236994a94dbc68e309d38b95af43c4fe42eb66d16c982f4a96b",
@@ -322,7 +322,7 @@
     "js/cambiar-dato.js": "18284fa4827f3230483e9e651b56e3821e9b43a44d52c99bc8584dc332fde7df",
     "js/cambio-centro.js": "721e3f9dd74682690d756e9681e8184bd20b2d1a536eab8cc3d3ffbbd7030205",
     "js/cambios-anteriores-ventana.js": "24a3d276713b9b221abb8b2e0fad2d23469c8fbfdcf0b06678c455fe438e634a",
-    "js/cambios-anteriores.js": "cbd020545179f408bd9caaaf7769f9c203f07253e4981f15b5eca481aa5cb7b6",
+    "js/cambios-anteriores.js": "d815d6576e0fc0a0375bd3f651f9c85bbad04aca458a919bb06ccc7bd102d467",
     "js/cambios-asuntos-pasar.js": "1492ba635f3322f1cdb2becfcec55db4b9d4b027f9a4bb3b8473a91b61349db4",
     "js/cambios-asuntos-repaso.js": "1313c2d68b59903700ed3c393c009f0dbbf8924d0cc7803a43e52ceabaff24c1",
     "js/cambios-asuntos.js": "4dca151510b3626c431726b73902dacd023aa728926099e849d790c5c043d2f1",
@@ -829,7 +829,7 @@
     "js/notas-migracion.js": "7ce2b1a9b9f3b2d074feb2137c072dab6c8b580b0d1bfac09439297f6a3cce07",
     "js/notas.js": "bfd872965303cd963fce24a8e99fd0dd65ee215cb0b20508512381f8e8e5f310",
     "js/novedades-ventana.js": "ef2d730794b0424a156f4b351a81d8f4e107feedba2560b08cc4c1b7531f1f57",
-    "js/novedades.js": "413c8ea1cae79a0b7448b4b69fa10bc876eefbed8930c75ce08633f60e67fbaf",
+    "js/novedades.js": "30bd2c7afbf7cced84091daf9c8949080cd073caa79be3cbc9ecd1ec6db0cde0",
     "js/nucleo-registro.js": "d5ddc5d819f4f43e6ab3ea2f3ed6a6e3edc02578f8f6643d0c8c9eb50b631ee2",
     "js/nucleo-tipos.js": "ffe5a0379e22339b5a55d13a9fccee48528b8587664f1cd2b256a29e830ff14e",
     "js/nucleo.js": "104d2b69821b3e4e4dafce759c4a4eeebc59d83a73572893a7430a8d8a55fb4a",
@@ -1039,7 +1039,7 @@
     "js/varios-cuadro.js": "c38cb7e94b6f0748ef14d081251e4e155087215c19fb7d9333a8ead674d02c3d",
     "js/ventanilla-comunicacion.js": "ac36651141a7c3a932dc1b0081dac230f2ac6a835033adef65c6e3e64ae55fff",
     "js/verificacion.js": "7bae57add882f3738d3eb3a75585781d32ed4c5389714339f99708eba5337ccc",
-    "js/version.js": "d268e9f26e5195fd26b1628bd556742b2e9c3dc708fb938f6c97c8a0c429ca39",
+    "js/version.js": "0b478e1c8763ba1a64447ee03c57b7c94605ba2dbc3cdb1040984699610d34ce",
     "js/versiones-previas.js": "8a71e15214cb1e4dff932e6d2ebb4ff69296c622daea975f177d441e19e85b51",
     "js/via-contacto.js": "2765fce39dd899badad5664b3a27ac0f857d9a2bf440e56e7998e1c57b4722f1",
     "js/visor.js": "5ae0f9fea162f97557029953d630a496851d1ba9955c728265e11a4756863693",
